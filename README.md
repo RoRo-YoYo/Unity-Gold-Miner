@@ -98,11 +98,11 @@ Item configurations determine monetary value, object size, and retrieval speed, 
 
 ## Documentation
 
-- [Gameplay Instructions](docs/INSTRUCTIONS.pdf)
+- [Gameplay Instructions](Docs/INSTRUCTIONS.pdf)
 
-- [Development Log](docs/devlog.pdf)
+- [Development Log](Docs/devlog.pdf)
 
-- [Asset Credits](CREDITS.txt)
+- [Asset Credits](Docs/CREDITS.txt)
 
 ## Acknowledgments
 
